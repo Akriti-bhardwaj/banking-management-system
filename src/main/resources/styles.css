@@ -1,0 +1,220 @@
+/* Dark Navy Theme for JavaFX #0f172a */
+
+.root {
+    -fx-background-color: #0f172a;
+    -fx-font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+    -fx-background-color: #1e293b;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 10, 0, 2, 0);
+}
+
+.logo-text {
+    -fx-text-fill: #38bdf8;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 20 0;
+}
+
+.nav-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #94a3b8;
+    -fx-font-size: 14px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 10 15 10 15;
+    -fx-cursor: hand;
+    -fx-background-radius: 8px;
+}
+
+.nav-btn:hover {
+    -fx-background-color: #334155;
+    -fx-text-fill: #e2e8f0;
+}
+
+.nav-btn-active {
+    -fx-background-color: #0ea5e9;
+    -fx-text-fill: #ffffff;
+}
+
+.nav-btn-active:hover {
+    -fx-background-color: #0284c7;
+}
+
+/* Topbar */
+.topbar {
+    -fx-background-color: #0f172a;
+    -fx-border-color: transparent transparent #1e293b transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.search-field {
+    -fx-background-color: #1e293b;
+    -fx-text-fill: #f1f5f9;
+    -fx-background-radius: 20px;
+    -fx-padding: 8 15 8 15;
+    -fx-prompt-text-fill: #64748b;
+    -fx-font-size: 14px;
+    -fx-border-color: #334155;
+    -fx-border-radius: 20px;
+}
+
+.search-field:focused {
+    -fx-border-color: #38bdf8;
+    -fx-background-color: #0f172a;
+}
+
+.user-name {
+    -fx-text-fill: #e2e8f0;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+/* Main Content Area */
+.main-scroll {
+    -fx-background-color: transparent;
+    -fx-background: #0f172a;
+}
+
+.main-scroll .viewport {
+    -fx-background-color: transparent;
+}
+
+.section-title {
+    -fx-text-fill: #f1f5f9;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-padding: 20 0 10 0;
+}
+
+/* Stat Cards */
+.stat-card {
+    -fx-background-radius: 12px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 8, 0, 2, 4);
+    -fx-cursor: hand;
+}
+
+.stat-card-gold {
+    -fx-background-color: linear-gradient(to bottom right, #f59e0b, #d97706);
+}
+
+.stat-card-blue {
+    -fx-background-color: linear-gradient(to bottom right, #3b82f6, #2563eb);
+}
+
+.stat-title {
+    -fx-text-fill: rgba(255, 255, 255, 0.8);
+    -fx-font-size: 14px;
+}
+
+.stat-value {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+/* Account Cards */
+.account-card {
+    -fx-background-color: #1e293b;
+    -fx-background-radius: 12px;
+    -fx-padding: 20;
+    -fx-pref-width: 250;
+    -fx-border-width: 2px 0 0 0;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.4), 5, 0, 0, 2);
+    -fx-cursor: hand;
+}
+
+.card-savings { -fx-border-color: #10b981 transparent transparent transparent; }
+.card-current { -fx-border-color: #3b82f6 transparent transparent transparent; }
+.card-loan { -fx-border-color: #ef4444 transparent transparent transparent; }
+.card-fd { -fx-border-color: #f59e0b transparent transparent transparent; }
+
+.acc-type-label {
+    -fx-text-fill: #94a3b8;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.acc-id-label {
+    -fx-text-fill: #f1f5f9;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.acc-bal-label {
+    -fx-text-fill: #38bdf8;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.acc-owner-label {
+    -fx-text-fill: #64748b;
+    -fx-font-size: 13px;
+}
+
+.action-btn {
+    -fx-background-color: #334155;
+    -fx-text-fill: #e2e8f0;
+    -fx-background-radius: 6px;
+    -fx-padding: 8 12;
+    -fx-cursor: hand;
+}
+
+.action-btn:hover {
+    -fx-background-color: #475569;
+}
+
+/* Toast Notifications */
+.toast {
+    -fx-font-size: 14px;
+    -fx-padding: 15 20;
+    -fx-background-radius: 8px;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 10, 0, 0, 5);
+}
+
+.toast-success {
+    -fx-background-color: rgba(16, 185, 129, 0.9);
+}
+
+.toast-error {
+    -fx-background-color: rgba(239, 68, 68, 0.9);
+}
+
+/* Charts Customization */
+.custom-chart, .custom-pie {
+    -fx-background-color: #1e293b;
+    -fx-background-radius: 12px;
+    -fx-padding: 15;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 8, 0, 2, 4);
+}
+
+.chart-title {
+    -fx-text-fill: #f1f5f9;
+    -fx-font-size: 16px;
+}
+
+.axis { -fx-tick-label-fill: #94a3b8; }
+.axis-label { -fx-text-fill: #94a3b8; }
+.chart-plot-background { -fx-background-color: transparent; }
+.chart-vertical-grid-lines { -fx-stroke: transparent; }
+.chart-horizontal-grid-lines { -fx-stroke: #334155; }
+
+/* Line Chart stroke */
+.default-color0.chart-series-line { -fx-stroke: #38bdf8; -fx-stroke-width: 3px; }
+.default-color0.chart-line-symbol { -fx-background-color: #38bdf8, white; }
+
+/* Pie Chart slices */
+.default-color0.chart-pie { -fx-pie-color: #3b82f6; }
+.default-color1.chart-pie { -fx-pie-color: #10b981; }
+.default-color2.chart-pie { -fx-pie-color: #f59e0b; }
+.default-color3.chart-pie { -fx-pie-color: #ef4444; }
+.chart-pie-label { -fx-fill: #e2e8f0; }
+
+.chart-legend {
+    -fx-background-color: transparent;
+}
+.chart-legend-item {
+    -fx-text-fill: #e2e8f0;
+}
